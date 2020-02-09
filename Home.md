@@ -6,8 +6,8 @@
 ## Desventajas
 * Aún no está desplegado oficialmente. Tiene su versión para recibir feedback.
 
-
-| - | Cypress | Protractor | Puppeteer | PlayWright |
+/***
+|  | Cypress | Protractor | Puppeteer | PlayWright |
 | Interfaz gráfica | Sí | No | No | Su Turno |
 | Generador de configuración | Sí | Sí (Con angular CLI) | No |	Su Turno |
 | Locators para AngularJS | No | Sí | No | Su Turno |
@@ -16,3 +16,4 @@
 | Grabación de pruebas | Sí | No | No | Su Turno |
 | Selenium backend | No | Sí | No | Su Turno |
 | Time-traveling | Sí |	No | No | Su Turno |
+***/
