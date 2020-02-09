@@ -10,7 +10,7 @@
 |-------------|------------|------------|------------|------------|
 | Interfaz gráfica | Sí | No | No | No |
 | Generador de configuración | Sí | Sí (Con angular CLI) | No |	No |
-| Locators para AngularJS | No | Sí | No | Su Turno |
+| Locators para AngularJS | No | Sí | No | No |
 | Integración con Test frameworks | No, interno (sintaxis jasmine) | Jasmine, Mocha, Cucumber | Principalmente todos | Principalmente todos |
 | Sistemas operativos |	Mac, Linux | Mac, Linux, Windows | Mac, Linux, Windows | Mac, Linux, Windows |
 | Grabación de pruebas | Sí | No | No | No |
