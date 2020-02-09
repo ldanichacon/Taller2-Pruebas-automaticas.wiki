@@ -1,9 +1,15 @@
 # PlayWright vs Puppeteer!
 ## Ventajas
+
+***
+
 * Mientras Puppeteer solo funciona para Chrome o chronium, PlayWright funciona para todos los browsers en su versión headless. En su versión normal funciona para chronium, webkit y firefox.
 * Hay una funcionalidad que permite esperar por conexión a la red y otros eventos.
 * Intenta ser _cloud-native_. Se refiere a poder tener aislado los _BrowserContext_, que pueden ser creados localmente, o proveídos como servicio.
 ## Desventajas
+
+***
+
 * Aún no está desplegado oficialmente. Tiene su versión para recibir feedback.
 
 | | Cypress | Protractor | Puppeteer | PlayWright |
