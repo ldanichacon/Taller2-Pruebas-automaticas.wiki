@@ -7,6 +7,13 @@
 * Aún no está desplegado oficialmente. Tiene su versión para recibir feedback.
 
 /***
+| __Animals__ | __Sports__ | __Fruits__ |
+|-------------|------------|------------|
+| Cat         | Soccer     | Apple      |
+| Dog         | Basketball | Orange     |
+***/
+
+/***
 |  | Cypress | Protractor | Puppeteer | PlayWright |
 | Interfaz gráfica | Sí | No | No | Su Turno |
 | Generador de configuración | Sí | Sí (Con angular CLI) | No |	Su Turno |
