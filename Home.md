@@ -8,11 +8,11 @@
 
 |  | Cypress | Protractor | Puppeteer | PlayWright |
 |-------------|------------|------------|------------|------------|
-| Interfaz gráfica | Sí | No | No | Su Turno |
-| Generador de configuración | Sí | Sí (Con angular CLI) | No |	Su Turno |
+| Interfaz gráfica | Sí | No | No | No |
+| Generador de configuración | Sí | Sí (Con angular CLI) | No |	No |
 | Locators para AngularJS | No | Sí | No | Su Turno |
-| Integración con Test frameworks | No, interno (sintaxis jasmine) | Jasmine, Mocha, Cucumber | Principalmente todos | Su Turno |
-| Sistemas operativos |	Mac, Linux | Mac, Linux, Windows | Mac, Linux, Windows | Su Turno |
-| Grabación de pruebas | Sí | No | No | Su Turno |
-| Selenium backend | No | Sí | No | Su Turno |
-| Time-traveling | Sí |	No | No | Su Turno |
+| Integración con Test frameworks | No, interno (sintaxis jasmine) | Jasmine, Mocha, Cucumber | Principalmente todos | Principalmente todos |
+| Sistemas operativos |	Mac, Linux | Mac, Linux, Windows | Mac, Linux, Windows | Mac, Linux, Windows |
+| Grabación de pruebas | Sí | No | No | No |
+| Selenium backend | No | Sí | No | No |
+| Time-traveling | Sí |	No | No | No |
